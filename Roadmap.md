@@ -8,4 +8,5 @@ Listed below are the intended features for the Suave International web applicati
 * Fix grammar mistake on Home component
 
 ### Medium Priority
+* Add support for mail box server
 * Add support for IP logging
