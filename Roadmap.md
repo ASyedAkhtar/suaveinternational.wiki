@@ -6,6 +6,9 @@ Listed below are the intended features for the Suave International web applicati
 * Add support for env var encryption
 * Add support for server name redirection
 * Fix grammar mistake on Home component
+* Componentization of: Posts, Tables
+* Sanitize HowToApply input fields
+* Server-side rendering
 
 ### Medium Priority
 * Add support for mail box server
